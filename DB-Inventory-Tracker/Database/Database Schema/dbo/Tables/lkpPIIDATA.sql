@@ -1,0 +1,7 @@
+﻿CREATE TABLE [dbo].[lkpPIIDATA]
+(
+	[Id] INT NOT NULL IDENTITY(1,1) PRIMARY KEY, 
+    [PII Data] BIT NULL, 
+    [DateAdded] DATETIME NULL, 
+    [DateUpdated] DATETIME NULL
+)

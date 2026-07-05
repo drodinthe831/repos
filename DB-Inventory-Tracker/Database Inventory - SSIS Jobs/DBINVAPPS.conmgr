@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="INVSQL"
+  DTS:DTSID="{2CEE6CB0-92C9-40D4-8399-106A6AD6A1B8}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=PRESCIO330DB201;Initial Catalog=DBINVAPPS;Provider=SQLNCLI11.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-{2CEE6CB0-92C9-40D4-8399-106A6AD6A1B8}INVSQL;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

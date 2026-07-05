@@ -1,0 +1,14 @@
+variables:
+   COMPILE: 'false'
+   CI_PIPELINE_SOURCE: 'merge_request_event'
+
+stages:
+- test
+
+sast:
+  stage: test
+  tags:
+    - dev-linux
+    - semgrep
+include:
+- template: Security/SAST.gitlab-ci.yml

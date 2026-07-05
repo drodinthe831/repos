@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="59f90fb0-1056-478f-8a13-23cfd73672cf" ChangeDateTime="12/20/2019 16:35:08">
+    <Property Name="ElementName" Value="[dbo].[lu_SQLTYPE].[f]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_SQLTYPE]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="fk_tbl_dbs_DBID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="f20a72fc-8452-46ac-9006-98fc71f16b7f" ChangeDateTime="12/23/2019 23:07:50">
+    <Property Name="ElementName" Value="[dbo].[FK_tbl_SQLINST_To_lu_SQLL]" />
+    <Property Name="ElementType" Value="SqlForeignKeyConstraint" />
+    <Property Name="ParentElementName" Value="[dbo].[tbl_SQLINST]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="[FK_tbl_SQLINST_To_lu_SQLLOCATION]" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="ea327bb8-f9ea-4428-8994-6c3cf34d6892" ChangeDateTime="01/10/2020 15:47:55">
+    <Property Name="ElementName" Value="[dbo].[lu_LOCATION].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_LOCATION]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="20ac8acd-bc06-4adb-b43b-034ae9f0b883" ChangeDateTime="01/10/2020 15:49:17">
+    <Property Name="ElementName" Value="[dbo].[lu_SQLLOCATION].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_SQLLOCATION]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="0a92e720-3da4-41fb-83c7-a299ac473f06" ChangeDateTime="01/10/2020 15:49:25">
+    <Property Name="ElementName" Value="[dbo].[lu_SQLEDITION].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_SQLEDITION]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="af911607-3eee-46ce-8df4-cc4ea1d574fc" ChangeDateTime="01/10/2020 15:49:38">
+    <Property Name="ElementName" Value="[dbo].[lu_SQLAPP].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_SQLAPP]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="23ee51c4-05ae-4318-96c9-591d764719c9" ChangeDateTime="01/10/2020 15:49:45">
+    <Property Name="ElementName" Value="[dbo].[lu_SQLCATEGORY].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_SQLCATEGORY]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="851d3f8e-0ebb-423e-b892-909722f68044" ChangeDateTime="01/10/2020 15:49:55">
+    <Property Name="ElementName" Value="[dbo].[lu_PRIORITY].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_PRIORITY]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="ed614378-a170-4cbc-992f-e354da4db158" ChangeDateTime="01/10/2020 15:50:12">
+    <Property Name="ElementName" Value="[dbo].[lu_OSVERS].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_OSVERS]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="22e86d51-210a-46a0-a67c-bbd76ee09784" ChangeDateTime="01/10/2020 15:50:44">
+    <Property Name="ElementName" Value="[dbo].[lu_SQLPRIORITY].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_SQLPRIORITY]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="ac043e7d-fa4f-4805-92ad-106951c9f9fe" ChangeDateTime="01/10/2020 15:50:54">
+    <Property Name="ElementName" Value="[dbo].[lu_SQLTYPE].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_SQLTYPE]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="87f421a7-0534-4d18-a81a-981daf7323d7" ChangeDateTime="01/10/2020 15:51:01">
+    <Property Name="ElementName" Value="[dbo].[lu_SQLVERSION].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lu_SQLVERSION]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="80ae842e-e5b6-4b1d-95be-d549fcbf8e1f" ChangeDateTime="01/10/2020 15:54:08">
+    <Property Name="ElementName" Value="[dbo].[tbl_SQLINSTDRV].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[tbl_SQLINSTDRV]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="f9b2eceb-a856-4714-b3a3-f5a9b353ae1f" ChangeDateTime="01/10/2020 19:08:50">
+    <Property Name="ElementName" Value="[dbo].[tbl_SQLINSTDRV].[fk_tbl_SQLINST_UUID]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[tbl_SQLINSTDRV]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="fk_tbl_SQLINST_ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="cda95ee5-4ef3-4788-b582-0049560f939e" ChangeDateTime="01/10/2020 19:08:59">
+    <Property Name="ElementName" Value="[dbo].[tbl_SQLINSTDRV].[fk_tbl_SQLDRV_UUID]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[tbl_SQLINSTDRV]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="fk_tbl_SQLDRV_ID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="e283e145-17c2-49ef-b1cf-264c253356cb" ChangeDateTime="04/15/2024 20:36:25">
+    <Property Name="ElementName" Value="[dbo].[DBAPPS].[URLS]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[DBAPPS]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="URL" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="fd38884d-c7a6-469a-8535-5b7c6864cd5a" ChangeDateTime="04/15/2024 21:20:09">
+    <Property Name="ElementName" Value="[dbo].[DBAPPS].[fk_lkpDBACCESS]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[DBAPPS]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="fk_lkpDBACCESSID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="5cba116c-bb2f-42ad-8566-9d4a2d39aa6b" ChangeDateTime="04/15/2024 21:20:13">
+    <Property Name="ElementName" Value="[dbo].[DBAPPS].[fk_lkpVENDOR]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[DBAPPS]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="fk_lkpVENDORID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="88aff2c7-83e5-454e-8810-c34a9045b414" ChangeDateTime="04/16/2024 00:44:41">
+    <Property Name="ElementName" Value="[dbo].[lkpACCESS].[Type]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lkpACCESS]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="AccessType" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="3a871b0c-dca7-4ec1-9da3-c20e365ec0d1" ChangeDateTime="04/16/2024 02:12:48">
+    <Property Name="ElementName" Value="[dbo].[lkpACTIVE].[PIA]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lkpACTIVE]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Active" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="855929a1-deb3-43f9-90ab-b49a3f00962b" ChangeDateTime="04/16/2024 02:29:40">
+    <Property Name="ElementName" Value="[dbo].[DBAPPS].[fk_lkpDBACCESSID]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[DBAPPS]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="fk_lkpACCESSID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="63ee1cb7-18d6-45bb-a152-e0d9709cd190" ChangeDateTime="11/14/2024 18:07:01">
+    <Property Name="ElementName" Value="[dbo].[DBLGIN].[Name]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[DBLGIN]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Login" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="01a0d7e7-6dc3-4f90-8ca7-65074cde95a3" ChangeDateTime="11/14/2024 18:07:18">
+    <Property Name="ElementName" Value="[dbo].[DBLGIN].[DateCreated]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[DBLGIN]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="CreateDate" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="7895b28b-32fd-46ec-a778-940311aaf1f1" ChangeDateTime="11/15/2024 19:58:16">
+    <Property Name="ElementName" Value="[dbo].[lkpDBVER].[LevelUpdate]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[lkpDBVER]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Level" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="2962a839-b423-458b-b312-7eeeb3b58cd2" ChangeDateTime="11/15/2024 20:03:23">
+    <Property Name="ElementName" Value="[dbo].[lkpDBVER].[IX_lkpDBVER_Column]" />
+    <Property Name="ElementType" Value="SqlIndex" />
+    <Property Name="ParentElementName" Value="[dbo].[lkpDBVER]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="[IX_lkpDBVER_SQLVersion]" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="99fc158a-d719-4be7-bd16-922db8a8e157" ChangeDateTime="12/30/2024 18:49:27">
+    <Property Name="ElementName" Value="[dbo].[DBACCESS].[INT]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[DBACCESS]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Item" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="bc9ba990-b3c8-4e22-aa66-5d191e3dd3c5" ChangeDateTime="12/30/2024 18:49:52">
+    <Property Name="ElementName" Value="[dbo].[DBACCESS].[Role]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[DBACCESS]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="DBRole" />
+  </Operation>
+</Operations>

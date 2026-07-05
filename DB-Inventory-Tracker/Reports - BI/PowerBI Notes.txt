@@ -1,0 +1,8 @@
+DBSize Total(MB) = 
+CALCULATE(
+	SUM(Databases[DBSize]),
+	FILTER(
+		ALLSELECTED(Databases[DBSize]),
+		ISONORAFTER(Databases[DBSize], MAX(Databases[DBSize]), DESC)
+	)
+)

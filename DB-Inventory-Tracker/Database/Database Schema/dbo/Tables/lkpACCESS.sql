@@ -1,0 +1,7 @@
+﻿CREATE TABLE [dbo].[lkpACCESS]
+(
+	[Id] INT NOT NULL IDENTITY(1,1) PRIMARY KEY, 
+    [AccessType] NCHAR(50) NOT NULL, 
+    [DateAdded] DATETIME NULL, 
+    [DateTime] DATETIME NULL
+)

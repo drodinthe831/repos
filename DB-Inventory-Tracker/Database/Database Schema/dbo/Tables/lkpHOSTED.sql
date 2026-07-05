@@ -1,0 +1,5 @@
+﻿CREATE TABLE [dbo].[lkpHOSTED]
+(
+	[Id] INT NOT NULL IDENTITY(1,1) PRIMARY KEY, 
+    [HostedBy] NCHAR(30) NOT NULL
+)
