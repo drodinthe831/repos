@@ -66,6 +66,7 @@
     <Folder Include="Security\" />
   </ItemGroup>
   <ItemGroup>
+    <Build Include="dbo\Stored Procedures\sp_SQLVersionImport.sql" />
     <Build Include="dbo\Tables\lkpPRIORITY.sql" />
     <Build Include="dbo\Tables\lkpOSVERS.sql" />
     <Build Include="dbo\Tables\lkpLOCATIONS.sql" />
