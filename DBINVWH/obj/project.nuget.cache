@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "w3L1aA6hykE=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\neo\\source\\repos\\DB-Inventory-Tracker\\DBINVWH\\DBINVWH.sqlproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.0\\microsoft.netframework.referenceassemblies.1.0.0.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.0\\microsoft.netframework.referenceassemblies.net472.1.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

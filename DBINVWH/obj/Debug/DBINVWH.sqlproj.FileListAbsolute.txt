@@ -1,0 +1,6 @@
+c:\Users\neo\source\repos\DB-Inventory-Tracker\DBINVWH\bin\Debug\DBINVWH.dacpac
+c:\Users\neo\source\repos\DB-Inventory-Tracker\DBINVWH\bin\Debug\DBINVWH.dll
+c:\Users\neo\source\repos\DB-Inventory-Tracker\DBINVWH\bin\Debug\DBINVWH.pdb
+c:\Users\neo\source\repos\DB-Inventory-Tracker\DBINVWH\obj\Debug\DBINVWH.sqlproj.AssemblyReference.cache
+c:\Users\neo\source\repos\DB-Inventory-Tracker\DBINVWH\obj\Debug\DBINVWH.dll
+c:\Users\neo\source\repos\DB-Inventory-Tracker\DBINVWH\obj\Debug\DBINVWH.pdb

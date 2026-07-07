@@ -1,5 +1,8 @@
 {
     "dataworkspace.excludedProjects": [
-        "DBAWRK/DBAWRK.sqlproj"
+        "DBAWRK/DBAWRK.sqlproj",
+        "db-inventory-tracker/db-inventory-tracker.sqlproj",
+        "Database/Database Schema/DBINVAPPS.sqlproj",
+        "xdb-inventory-tracker/db-inventory-tracker.sqlproj"
     ]
 }
